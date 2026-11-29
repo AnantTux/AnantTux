@@ -7,8 +7,8 @@
   &nbsp;
   <a href="https://leetcode.com/u/Anant53/"><img src="./assets/btn-leetcode.svg" alt="LeetCode" height="34" /></a>
   &nbsp;
-  <a href="https://www.credly.com/badges/f179b397-37aa-4e5f-b365-aa1cce5d8b97"><img src="./assets/btn-sc900.svg" alt="Microsoft SC-900" height="34" /></a>
-  &nbsp;
+  <!-- <a href="https://www.credly.com/badges/f179b397-37aa-4e5f-b365-aa1cce5d8b97"><img src="./assets/btn-sc900.svg" alt="Microsoft SC-900" height="34" /></a>
+  &nbsp; -->
   <a href="mailto:anantkaurav53@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="34" /></a>
 </p>
 
