@@ -23,5 +23,5 @@
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=AnantTux&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=2dd4bf" height="175" alt="AnantTux GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnantTux&layout=compact&langs_count=6&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" height="175" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=AnantTux&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=2dd4bf&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" height="175" alt="AnantTux GitHub Streak" />
 </p>
