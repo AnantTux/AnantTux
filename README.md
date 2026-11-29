@@ -22,5 +22,5 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnantTux&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=2dd4bf" width="48.5%" alt="AnantTux GitHub Stats" />&nbsp;<img src="https://streak-stats.demolab.com/?user=AnantTux&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=2dd4bf&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" width="48.5%" alt="AnantTux GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnantTux&show_icons=true&card_width=495&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=2dd4bf" width="49.2%" alt="AnantTux GitHub Stats" />&nbsp;<img src="https://streak-stats.demolab.com/?user=AnantTux&background=0d1117&border=30363d&stroke=30363d&ring=2dd4bf&fire=2dd4bf&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" width="49.2%" alt="AnantTux GitHub Streak" />
 </p>
