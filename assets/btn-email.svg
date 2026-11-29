@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="102" height="34" viewBox="0 0 102 34" role="img" aria-label="Email">
+  <rect x="0.5" y="0.5" width="101" height="33" rx="6" fill="#161b22" stroke="#30363d"/>
+  <rect x="12" y="10.5" width="17" height="13" rx="2" fill="none" stroke="#2dd4bf" stroke-width="1.7"/>
+  <polyline points="13,11.5 20.5,17.5 28,11.5" fill="none" stroke="#2dd4bf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="21.5" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Email</text>
+</svg>

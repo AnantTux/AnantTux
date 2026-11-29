@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="162" height="34" viewBox="0 0 162 34" role="img" aria-label="Microsoft SC-900">
+  <rect x="0.5" y="0.5" width="161" height="33" rx="6" fill="#161b22" stroke="#30363d"/>
+  <rect x="13" y="9" width="7" height="7" fill="#f25022"/>
+  <rect x="21" y="9" width="7" height="7" fill="#7fba00"/>
+  <rect x="13" y="17" width="7" height="7" fill="#00a4ef"/>
+  <rect x="21" y="17" width="7" height="7" fill="#ffb900"/>
+  <text x="36" y="21.5" fill="#e6edf3" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Microsoft SC-900</text>
+</svg>
