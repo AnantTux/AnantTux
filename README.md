@@ -16,7 +16,7 @@
 
 - 🎓 B.Tech in Computer Science & Engineering at **VIT Bhopal** (2023 – 2027)
 - 💻 Building full-stack applications with **Next.js, React, Node.js, PostgreSQL, MongoDB, Redis & BullMQ**
-- 🛠️ Technical Event Coordinator at **GDGC VIT Bhopal** · **Microsoft Certified (SC-900)**
+<!-- - 🛠️ Technical Event Coordinator at **GDGC VIT Bhopal** · **Microsoft Certified (SC-900)** -->
 - 🐧 Linux & Windows workflow automation enthusiast (**WSL2, Neovim, Bash, Docker**) & **LeetCode** problem solver
 
 ---
