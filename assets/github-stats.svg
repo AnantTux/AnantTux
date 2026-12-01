@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="Anant Kaurav's GitHub Stats">
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #58a6ff; }
+    .stat { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .bold { font-weight: 700; }
+    .ring-num { font: 800 26px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3; }
+    .ring-sub { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+  </style>
+
+  <rect x="0.5" y="0.5" rx="4.5" width="494" height="194" fill="#0d1117" stroke="#30363d"/>
+
+  <text x="25" y="36" class="header">Anant Kaurav's GitHub Stats</text>
+
+  <!-- Total Stars -->
+  <g transform="translate(25, 58)">
+    <path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z" stroke="#2dd4bf" stroke-width="1.4" stroke-linejoin="round" fill="none"/>
+    <text x="25" y="12" class="stat">Total Stars Earned:</text>
+    <text x="215" y="12" class="stat bold">0</text>
+  </g>
+
+  <!-- Total Commits -->
+  <g transform="translate(25, 83)">
+    <circle cx="8" cy="8" r="6" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <path d="M8 4.8V8l2.2 1.6" stroke="#2dd4bf" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="25" y="12" class="stat">Total Commits (last year):</text>
+    <text x="215" y="12" class="stat bold">109</text>
+  </g>
+
+  <!-- Total PRs -->
+  <g transform="translate(25, 108)">
+    <circle cx="4.5" cy="4" r="1.7" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <circle cx="4.5" cy="12" r="1.7" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <circle cx="12" cy="12" r="1.7" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <path d="M4.5 5.7v4.6M12 10.3V6.5a2 2 0 0 0-2-2H8.2" stroke="#2dd4bf" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="25" y="12" class="stat">Total PRs:</text>
+    <text x="215" y="12" class="stat bold">10</text>
+  </g>
+
+  <!-- Total Issues -->
+  <g transform="translate(25, 133)">
+    <circle cx="8" cy="8" r="6" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <circle cx="8" cy="8" r="1" fill="#2dd4bf"/>
+    <text x="25" y="12" class="stat">Total Issues:</text>
+    <text x="215" y="12" class="stat bold">2</text>
+  </g>
+
+  <!-- Contributed to -->
+  <g transform="translate(25, 158)">
+    <path d="M3.5 2.5h8.5v11H3.5a1.5 1.5 0 0 1-1.5-1.5V4a1.5 1.5 0 0 1 1.5-1.5z" stroke="#2dd4bf" stroke-width="1.4" fill="none"/>
+    <path d="M5.5 2.5v11" stroke="#2dd4bf" stroke-width="1.4"/>
+    <text x="25" y="12" class="stat">Contributed to (last year):</text>
+    <text x="215" y="12" class="stat bold">2</text>
+  </g>
+
+  <!-- Right summary ring (matches Streak card ring + label style) -->
+  <g transform="translate(405, 92)">
+    <circle cx="0" cy="0" r="36" stroke="#30363d" stroke-width="5.5" fill="none"/>
+    <circle cx="0" cy="0" r="36" stroke="#2dd4bf" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="176 50" transform="rotate(-90)" fill="none"/>
+    <text x="0" y="9" text-anchor="middle" class="ring-num">15</text>
+    <text x="0" y="58" text-anchor="middle" class="ring-sub" style="fill: #58a6ff; font-size: 12px;">Public Repos</text>
+  </g>
+</svg>
