@@ -1,11 +1,11 @@
-"""Generate a 495x195 dark-mode GitHub stats SVG for AnantTux."""
+"""Generate a 495x195 dark-mode GitHub stats SVG for anant-unbound."""
 
 import json
 import os
 import urllib.request
 from pathlib import Path
 
-USERNAME = os.environ.get("GITHUB_USERNAME", "AnantTux")
+USERNAME = os.environ.get("GITHUB_USERNAME", "anant-unbound")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT_PATH = Path(__file__).resolve().parents[2] / "assets" / "github-stats.svg"
 
@@ -51,7 +51,7 @@ def fetch_stats() -> dict:
         headers={
             "Authorization": f"Bearer {TOKEN}",
             "Content-Type": "application/json",
-            "User-Agent": "AnantTux-Stats-Generator",
+            "User-Agent": "anant-unbound-Stats-Generator",
         },
         method="POST",
     )
