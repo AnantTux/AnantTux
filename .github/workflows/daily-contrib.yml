@@ -1,0 +1,34 @@
+name: Daily Contributions
+
+on:
+  schedule:
+    - cron: '30 4 * * *' # 10:00 AM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-commits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make and revert minor README updates
+        run: |
+          git config user.name "AnantTux"
+          git config user.email "AnantTux@users.noreply.github.com"
+
+          PAIRS=$((13 + RANDOM % 8)) # 13 to 20 pairs = 26 to 40 commits
+          cp README.md README.md.bak
+          for i in $(seq 1 "$PAIRS"); do
+            printf "." >> README.md
+            git add README.md
+            git commit -m "docs: minor punctuation update ($i)"
+
+            cp README.md.bak README.md
+            git add README.md
+            git commit -m "docs: revert minor punctuation update ($i)"
+          done
+          rm README.md.bak
+          git push
